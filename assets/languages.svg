@@ -4,30 +4,30 @@
   <text x="25" y="52" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="11" fill="#8B949E">by bytes across the repositories I work in</text>
   <clipPath id="barclip"><rect x="25" y="66" width="445" height="9" rx="4"/></clipPath>
   <g clip-path="url(#barclip)">
-    <rect x="25.00" y="66" width="337.18" height="9" fill="#4F5D95"/>
-    <rect x="361.58" y="66" width="38.22" height="9" fill="#e34c26"/>
-    <rect x="399.21" y="66" width="24.97" height="9" fill="#f1e05a"/>
-    <rect x="423.58" y="66" width="16.82" height="9" fill="#663399"/>
-    <rect x="439.80" y="66" width="11.14" height="9" fill="#1797c0"/>
-    <rect x="450.34" y="66" width="8.94" height="9" fill="#3178c6"/>
-    <rect x="458.68" y="66" width="6.83" height="9" fill="#c1d026"/>
-    <rect x="464.91" y="66" width="5.69" height="9" fill="#3572A5"/>
+    <rect x="25.00" y="66" width="335.87" height="9" fill="#4F5D95"/>
+    <rect x="360.27" y="66" width="38.31" height="9" fill="#e34c26"/>
+    <rect x="397.98" y="66" width="25.53" height="9" fill="#f1e05a"/>
+    <rect x="422.91" y="66" width="16.89" height="9" fill="#663399"/>
+    <rect x="439.20" y="66" width="11.78" height="9" fill="#1797c0"/>
+    <rect x="450.39" y="66" width="8.90" height="9" fill="#3178c6"/>
+    <rect x="458.69" y="66" width="6.81" height="9" fill="#c1d026"/>
+    <rect x="464.90" y="66" width="5.70" height="9" fill="#3572A5"/>
   </g>
   <circle cx="30" cy="102" r="5" fill="#4F5D95"/>
   <text x="43" y="106" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="12" fill="#C9D1D9">PHP</text>
-  <text x="225" y="106" text-anchor="end" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="12" font-weight="600" fill="#8B949E">75.1&#8201;%</text>
+  <text x="225" y="106" text-anchor="end" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="12" font-weight="600" fill="#8B949E">74.8&#8201;%</text>
   <circle cx="265" cy="102" r="5" fill="#e34c26"/>
   <text x="278" y="106" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="12" fill="#C9D1D9">HTML</text>
   <text x="460" y="106" text-anchor="end" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="12" font-weight="600" fill="#8B949E">8.4&#8201;%</text>
   <circle cx="30" cy="125" r="5" fill="#f1e05a"/>
   <text x="43" y="129" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="12" fill="#C9D1D9">JavaScript</text>
-  <text x="225" y="129" text-anchor="end" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="12" font-weight="600" fill="#8B949E">5.4&#8201;%</text>
+  <text x="225" y="129" text-anchor="end" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="12" font-weight="600" fill="#8B949E">5.6&#8201;%</text>
   <circle cx="265" cy="125" r="5" fill="#663399"/>
   <text x="278" y="129" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="12" fill="#C9D1D9">CSS</text>
   <text x="460" y="129" text-anchor="end" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="12" font-weight="600" fill="#8B949E">3.6&#8201;%</text>
   <circle cx="30" cy="148" r="5" fill="#1797c0"/>
   <text x="43" y="152" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="12" fill="#C9D1D9">Apex</text>
-  <text x="225" y="152" text-anchor="end" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="12" font-weight="600" fill="#8B949E">2.4&#8201;%</text>
+  <text x="225" y="152" text-anchor="end" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="12" font-weight="600" fill="#8B949E">2.5&#8201;%</text>
   <circle cx="265" cy="148" r="5" fill="#3178c6"/>
   <text x="278" y="152" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="12" fill="#C9D1D9">TypeScript</text>
   <text x="460" y="152" text-anchor="end" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="12" font-weight="600" fill="#8B949E">1.9&#8201;%</text>
