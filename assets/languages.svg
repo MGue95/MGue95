@@ -4,11 +4,11 @@
   <text x="25" y="52" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="11" fill="#8B949E">by bytes across the repositories I work in</text>
   <clipPath id="barclip"><rect x="25" y="66" width="445" height="9" rx="4"/></clipPath>
   <g clip-path="url(#barclip)">
-    <rect x="25.00" y="66" width="335.85" height="9" fill="#4F5D95"/>
-    <rect x="360.25" y="66" width="38.31" height="9" fill="#e34c26"/>
-    <rect x="397.96" y="66" width="25.53" height="9" fill="#f1e05a"/>
+    <rect x="25.00" y="66" width="335.82" height="9" fill="#4F5D95"/>
+    <rect x="360.22" y="66" width="38.31" height="9" fill="#e34c26"/>
+    <rect x="397.94" y="66" width="25.55" height="9" fill="#f1e05a"/>
     <rect x="422.89" y="66" width="16.89" height="9" fill="#663399"/>
-    <rect x="439.18" y="66" width="11.80" height="9" fill="#1797c0"/>
+    <rect x="439.18" y="66" width="11.81" height="9" fill="#1797c0"/>
     <rect x="450.39" y="66" width="8.90" height="9" fill="#3178c6"/>
     <rect x="458.69" y="66" width="6.81" height="9" fill="#c1d026"/>
     <rect x="464.90" y="66" width="5.70" height="9" fill="#3572A5"/>
