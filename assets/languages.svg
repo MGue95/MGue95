@@ -4,14 +4,14 @@
   <text x="25" y="52" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="11" fill="#8B949E">by bytes across the repositories I work in</text>
   <clipPath id="barclip"><rect x="25" y="66" width="445" height="9" rx="4"/></clipPath>
   <g clip-path="url(#barclip)">
-    <rect x="25.00" y="66" width="335.30" height="9" fill="#4F5D95"/>
-    <rect x="359.70" y="66" width="38.29" height="9" fill="#e34c26"/>
-    <rect x="397.39" y="66" width="25.61" height="9" fill="#f1e05a"/>
-    <rect x="422.40" y="66" width="16.90" height="9" fill="#663399"/>
-    <rect x="438.71" y="66" width="11.91" height="9" fill="#1797c0"/>
-    <rect x="450.02" y="66" width="8.89" height="9" fill="#3178c6"/>
-    <rect x="458.31" y="66" width="6.80" height="9" fill="#c1d026"/>
-    <rect x="464.50" y="66" width="6.10" height="9" fill="#3572A5"/>
+    <rect x="25.00" y="66" width="335.24" height="9" fill="#4F5D95"/>
+    <rect x="359.64" y="66" width="38.28" height="9" fill="#e34c26"/>
+    <rect x="397.33" y="66" width="25.63" height="9" fill="#f1e05a"/>
+    <rect x="422.35" y="66" width="16.90" height="9" fill="#663399"/>
+    <rect x="438.66" y="66" width="11.92" height="9" fill="#1797c0"/>
+    <rect x="449.97" y="66" width="8.89" height="9" fill="#3178c6"/>
+    <rect x="458.26" y="66" width="6.79" height="9" fill="#c1d026"/>
+    <rect x="464.46" y="66" width="6.14" height="9" fill="#3572A5"/>
   </g>
   <circle cx="30" cy="102" r="5" fill="#4F5D95"/>
   <text x="43" y="106" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="12" fill="#C9D1D9">PHP</text>
