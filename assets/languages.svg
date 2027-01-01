@@ -4,9 +4,9 @@
   <text x="25" y="52" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="11" fill="#8B949E">by bytes across the repositories I work in</text>
   <clipPath id="barclip"><rect x="25" y="66" width="445" height="9" rx="4"/></clipPath>
   <g clip-path="url(#barclip)">
-    <rect x="25.00" y="66" width="306.67" height="9" fill="#4F5D95"/>
-    <rect x="331.07" y="66" width="69.92" height="9" fill="#e34c26"/>
-    <rect x="400.39" y="66" width="24.34" height="9" fill="#f1e05a"/>
+    <rect x="25.00" y="66" width="306.65" height="9" fill="#4F5D95"/>
+    <rect x="331.05" y="66" width="69.91" height="9" fill="#e34c26"/>
+    <rect x="400.36" y="66" width="24.35" height="9" fill="#f1e05a"/>
     <rect x="424.12" y="66" width="15.66" height="9" fill="#663399"/>
     <rect x="439.18" y="66" width="12.35" height="9" fill="#1797c0"/>
     <rect x="450.93" y="66" width="8.17" height="9" fill="#3178c6"/>
